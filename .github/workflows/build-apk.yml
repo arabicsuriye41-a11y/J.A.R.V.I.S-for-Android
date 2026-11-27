@@ -20,8 +20,11 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Android SDK kur
-        uses: android-actions/setup-android@v3
+- name: Android SDK kur
+  uses: android-actions/setup-android@v3
+
+- name: SDK lisanslarını kabul et
+  run: yes | sdkmanager --licenses
 
       - name: Gradle izinleri
         run: chmod +x gradlew
