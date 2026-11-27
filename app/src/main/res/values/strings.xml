@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">JARVIS</string>
+    <string name="nav_command_center">Merkez</string>
+    <string name="nav_history">Geçmiş</string>
+    <string name="nav_memory">Hafıza</string>
+    <string name="nav_settings">Ayarlar</string>
+    <string name="status_idle">Beklemede</string>
+    <string name="status_listening">Dinliyor</string>
+    <string name="status_thinking">Düşünüyor</string>
+    <string name="status_speaking">Konuşuyor</string>
+    <string name="status_processing">Komut İşleniyor</string>
+    <string name="status_error">Bağlantı / Sistem Hatası</string>
+    <string name="permission_mic_rationale">Sesli komutları ve doğal Türkçe konuşmanızı anlayabilmem için mikrofon iznine ihtiyacım var.</string>
+    <string name="permission_contacts_rationale">WhatsApp mesajlarında kişi eşleştirebilmem için rehber okuma iznine ihtiyacım var.</string>
+</resources>

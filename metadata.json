@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS",
+  "description": "Türkçe, sesli etkileşimli ve Gemini yapay zeka destekli fütüristik kişisel asistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
